@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Payment.Operations.AI.Api/Payment.Operations.AI.Api.csproj" Id="34fb6c55-9da8-4a91-b9cd-c219c1b4d92a" />
+    <Project Path="Payment.Operations.AI.Application/Payment.Operations.AI.Application.csproj" Id="9d294901-2470-40fd-9928-5e60d3132c4b" />
+    <Project Path="Payment.Operations.AI.Domain/Payment.Operations.AI.Domain.csproj" Id="c077414f-915b-4659-8578-a589cf6f60bf" />
+    <Project Path="Payment.Operations.AI.Infrastructure/Payment.Operations.AI.Infrastructure.csproj" Id="989054fb-c5d6-43e8-9582-9719f5359dcb" />
+    <Project Path="Payment.Operations.AI/Payment.Operations.AI.csproj" Id="798f97c1-b9c1-4b65-918f-2a1747630af5" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="Payment.Operations.AI.IntegrationTests/Payment.Operations.AI.IntegrationTests.csproj" Id="e83191ab-bdde-48e3-af1c-754cb0b4163e" />
+    <Project Path="Payment.Operations.AI.UnitTests/Payment.Operations.AI.UnitTests.csproj" Id="42709f7c-0153-40cb-8a87-06327d270f66" />
+  </Folder>
+</Solution>
