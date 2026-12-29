@@ -1,4 +1,10 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="docker-compose.yml" />
+  </Folder>
   <Folder Name="/src/">
     <Project Path="Payment.Operations.AI.Api/Payment.Operations.AI.Api.csproj" Id="34fb6c55-9da8-4a91-b9cd-c219c1b4d92a" />
     <Project Path="Payment.Operations.AI.Application/Payment.Operations.AI.Application.csproj" Id="9d294901-2470-40fd-9928-5e60d3132c4b" />

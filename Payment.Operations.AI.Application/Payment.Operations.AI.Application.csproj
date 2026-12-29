@@ -10,4 +10,12 @@
     <ProjectReference Include="..\Payment.Operations.AI.Domain\Payment.Operations.AI.Domain.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Abstractions\AI\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
+  </ItemGroup>
+
 </Project>

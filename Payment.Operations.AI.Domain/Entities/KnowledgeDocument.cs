@@ -7,7 +7,7 @@ public class KnowledgeDocument
     public string Category { get; private set; } = string.Empty;
     public string Content { get; private set; } = string.Empty;
     public string Source { get; private set; } = string.Empty;
-    public DateTimeOffset CreateAt { get; private set; }
+    public DateTimeOffset CreatedAt { get; private set; }
     public bool IsActive { get; private set; }
 
     public KnowledgeDocument() { }
@@ -35,7 +35,7 @@ public class KnowledgeDocument
         Content = content.Trim();
         Category = category.Trim();
         Source = source.Trim();
-        CreateAt = DateTimeOffset.UtcNow;
+        CreatedAt = DateTimeOffset.UtcNow;
         IsActive = true;
     }
 

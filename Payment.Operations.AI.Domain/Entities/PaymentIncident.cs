@@ -8,7 +8,7 @@ public class PaymentIncident
     public Guid PaymentId { get; private set; }
     public string Description { get; private set; } = string.Empty;
     public IncidentSeverity Severity { get; private set; }
-    public DateTimeOffset OccuredAt { get; private set; }
+    public DateTimeOffset OccurredAt { get; private set; }
     public string? Remarks { get; private set; }
     public Payment Payment { get; private set; } = null!;
     public PaymentIncident() { }
@@ -28,7 +28,7 @@ public class PaymentIncident
         PaymentId = paymentId;
         Description = description.Trim();
         Severity = severity;
-        OccuredAt = DateTimeOffset.UtcNow;
+        OccurredAt = DateTimeOffset.UtcNow;
     }
 
     public void Resolve(string remarks)
