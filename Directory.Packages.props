@@ -1,0 +1,21 @@
+<Project>
+	<PropertyGroup>
+		<ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+		<CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+	</PropertyGroup>
+	<ItemGroup Label="Infrastructure">
+		<PackageVersion Include="Microsoft.EntityFrameworkCore" version="10.0.16" />
+		<PackageVersion Include="Microsoft.EntityFrameworkCore.Design" version="10.0.16" />
+		<PackageVersion Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.16" />
+		<PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" version="10.0.4" />
+	</ItemGroup>
+	<ItemGroup Label="Tests">
+		<PackageVersion Include="xunit.v3" version="4.0.4" />
+		<PackageVersion Include="xunit.runner.visualstudio" version="4.0.2" />
+		<PackageVersion Include="coverlet.collector" version="10.1.1" />
+		<PackageVersion Include="Microsoft.NET.Test.Sdk" version="18.13.0" />
+	</ItemGroup>
+	<ItemGroup Label="API">
+		<PackageVersion Include="Microsoft.AspNetCore.OpenApi" version="11.0.1" />
+	</ItemGroup>
+</Project>
