@@ -16,6 +16,7 @@
 		<PackageVersion Include="Microsoft.NET.Test.Sdk" version="18.13.0" />
 	</ItemGroup>
 	<ItemGroup Label="API">
-		<PackageVersion Include="Microsoft.AspNetCore.OpenApi" version="11.0.1" />
+		<PackageVersion Include="Microsoft.AspNetCore.OpenApi" version="10.0.16" />
+		<PackageVersion Include="Scalar.AspNetCore" Version="3.6.0" />
 	</ItemGroup>
 </Project>

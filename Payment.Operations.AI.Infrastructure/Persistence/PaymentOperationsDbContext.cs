@@ -1,9 +1,10 @@
 ﻿using Microsoft.EntityFrameworkCore;
+using Payment.Operations.AI.Application.Common;
 using Payment.Operations.AI.Domain.Entities;
 
 namespace Payment.Operations.AI.Infrastructure.Persistence;
 
-public class PaymentOperationsDbContext : DbContext
+public class PaymentOperationsDbContext : DbContext, IApplicationDbContext
 {
     public PaymentOperationsDbContext(DbContextOptions<PaymentOperationsDbContext> options) : base(options)
     {

@@ -5,13 +5,29 @@ namespace Payment.Operations.AI.Application.Payments.GetPaymentByReference;
 
 public sealed class GetPaymentByReferenceHandler(IApplicationDbContext dbContext)
 {
-    public async Task<Payment.Operations.AI.Domain.Entities.Payment?> GetPaymentByReferenceAsync(
-        string paymentReference,
+    public async Task<PaymentResponse?> HandleAsync(
+        GetPaymentByReferenceQuery query,
         CancellationToken cancellationToken)
     {
-        return await dbContext.Payments
+        if (string.IsNullOrWhiteSpace(query.PaymentReference))
+            throw new ArgumentException("Payment reference is required.");
+
+        var payment = await dbContext.Payments
             .AsNoTracking()
-            .FirstOrDefaultAsync(p => p.PaymentReference == paymentReference,
+            .FirstOrDefaultAsync(p => p.PaymentReference == query.PaymentReference,
             cancellationToken);
+
+        if (payment is null)
+            return null;
+
+        return new PaymentResponse(
+            payment.Id,
+            payment.Amount,
+            payment.Currency,
+            payment.Status.ToString(),
+            payment.PaymentReference,
+            payment.FailureReason,
+            payment.CreatedAt,
+            payment.UpdatedAt);
     }
 }
