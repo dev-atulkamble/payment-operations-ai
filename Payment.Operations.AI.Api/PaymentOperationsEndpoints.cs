@@ -11,6 +11,7 @@ public static class PaymentOperationsEndpoints
             .WithTags("PaymentOperations");
 
         GetPaymentReferenceEndpoint.MapEndpoint(group);
+        SearchPaymentsEndpoint.MapEndpoint(group);
         return builder;
     }
 }
