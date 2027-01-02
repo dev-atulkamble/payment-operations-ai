@@ -8,7 +8,7 @@ namespace Payment.Operations.AI.Api.Endpoints
         public static RouteGroupBuilder MapEndpoint(RouteGroupBuilder builder)
         {
             builder.MapGet("/paymentReference", HandleAsync)
-                .WithName("GetPayments")
+                .WithSummary("Get payment references")
                 .Produces<PaymentResponse?>(StatusCodes.Status200OK)
                 .Produces(StatusCodes.Status404NotFound)
                 .Produces(StatusCodes.Status400BadRequest);
@@ -22,6 +22,10 @@ namespace Payment.Operations.AI.Api.Endpoints
             CancellationToken cancellationToken)
         {
             GetPaymentByReferenceQuery query = new(paymentId);
+
+            if (string.IsNullOrWhiteSpace(query.PaymentReference))
+                throw new ArgumentException("Payment reference is required.");
+
             var response = await handler.HandleAsync(query, cancellationToken);
             return Results.Ok(response);
         }
